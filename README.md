@@ -1,4 +1,4 @@
-# Hi there, I'm Bhakar Ali! 👋
+# Hi there, I'm T Bhakar Ali! 👋
 
 🎓 B.Tech in Computer Science and Engineering<br>
 💼 Software Engineer with 2+ years in application development and support<br>
